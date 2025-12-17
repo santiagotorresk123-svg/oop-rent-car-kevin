@@ -12,6 +12,9 @@ public class Cliente {
         this.cedula = cedula;
         this.telefono = telefono;
     }
+    public String getNombre() {
+        return nombre;
+    }
 
     // Métodos
     public void mostrarDatos() {

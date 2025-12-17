@@ -13,6 +13,9 @@ public class Vehiculo {
         this.tarifaDiaria = tarifaDiaria;
         this.disponible = disponible;
     }
+    public String getModelo() {
+        return modelo;
+    }
 
     // Métodos
     public void mostrarInfo() {
